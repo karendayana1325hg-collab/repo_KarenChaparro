@@ -1,0 +1,6 @@
+-Nombre proyecto:
+-Descripción:
+-Instalación:
+-Uso:
+-Tecnologias:
+-Autores:
